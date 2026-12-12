@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Assessment-provided inputs and per-load predictions
+data/*.csv
+validation_predictions.csv
+
+# Reproducible model outputs and model artifacts
+outputs/

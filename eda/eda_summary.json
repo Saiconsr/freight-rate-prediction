@@ -1,0 +1,89 @@
+{
+  "rows": 48000,
+  "columns": 16,
+  "date_start": "2025-01-01",
+  "date_end": "2025-10-31",
+  "unique_calendar_dates": 304,
+  "target_mean": 2373.9806822916667,
+  "target_median": 2030.76,
+  "target_max": 25533.0,
+  "target_skew": 1.9023948792201801,
+  "target_p99": 5972.834000000003,
+  "target_above_10000_count": 103,
+  "distance_target_pearson_correlation": 0.9085191518300795,
+  "missing_weight_count": 300,
+  "nonpositive_weight_count": 292,
+  "missing_market_index_count": 374,
+  "duplicate_full_rows": 0,
+  "unique_cities": 64,
+  "cities_with_inconsistent_coordinates": 0,
+  "equipment_rate_per_mile": {
+    "Reefer": {
+      "count": 12045,
+      "median": 2.3115399480978414,
+      "mean": 2.3833764536690167
+    },
+    "Flatbed": {
+      "count": 8753,
+      "median": 2.219683448391985,
+      "mean": 2.2947286337981336
+    },
+    "Dry Van": {
+      "count": 27202,
+      "median": 2.046203197542817,
+      "mean": 2.115400886847327
+    }
+  },
+  "monthly_rate_per_mile": {
+    "2025-01": {
+      "count": 4918,
+      "median": 2.0291576557165607,
+      "mean": 2.1002208158922437
+    },
+    "2025-02": {
+      "count": 4337,
+      "median": 2.061142796226214,
+      "mean": 2.1228854480398427
+    },
+    "2025-03": {
+      "count": 5036,
+      "median": 2.1392786400606116,
+      "mean": 2.2061317077737113
+    },
+    "2025-04": {
+      "count": 4819,
+      "median": 2.1466988540515386,
+      "mean": 2.2103086817571396
+    },
+    "2025-05": {
+      "count": 4913,
+      "median": 2.1901941557168074,
+      "mean": 2.2601064958987447
+    },
+    "2025-06": {
+      "count": 4783,
+      "median": 2.2478847651180898,
+      "mean": 2.3324837814884014
+    },
+    "2025-07": {
+      "count": 4912,
+      "median": 2.1874218297132746,
+      "mean": 2.2559522403440386
+    },
+    "2025-08": {
+      "count": 4759,
+      "median": 2.120525234741784,
+      "mean": 2.188584370966633
+    },
+    "2025-09": {
+      "count": 4670,
+      "median": 2.1596216424733026,
+      "mean": 2.2297249726276376
+    },
+    "2025-10": {
+      "count": 4853,
+      "median": 2.1638275204665245,
+      "mean": 2.2397625947405086
+    }
+  }
+}
